@@ -1,0 +1,115 @@
+\documentclass[aspectratio=169]{beamer}
+\beamertemplatenavigationsymbolsempty
+\usecolortheme{beaver}
+\setbeamertemplate{footline}[page number]
+\setbeamertemplate{itemize item}{\textendash}
+\setbeamertemplate{section in toc}[sections numbered]
+\usepackage{fontspec}
+\setmainfont{cmunrm.otf}[BoldFont=cmunbx.otf,ItalicFont=cmunti.otf,BoldItalicFont=cmunbi.otf]
+\setsansfont{cmunss.otf}[BoldFont=cmunsx.otf,ItalicFont=cmunsi.otf,BoldItalicFont=cmunso.otf]
+\usepackage[english,russian]{babel}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+
+\definecolor{ink}{HTML}{153750}
+\definecolor{ocean}{HTML}{007571}
+\definecolor{mist}{HTML}{EBF4F4}
+\setbeamercolor{normal text}{fg=ink}
+\setbeamercolor{frametitle}{fg=ink,bg=white}
+\setbeamercolor{structure}{fg=ocean}
+\setbeamercolor{alerted text}{fg=ocean}
+\setbeamercolor{block title}{fg=white,bg=ocean}
+\setbeamercolor{block body}{fg=ink,bg=mist}
+\setbeamerfont{frametitle}{series=\bfseries}
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\title{Символьная регрессия с помощью GFlowNets}
+\author{Эйнуллаев Алтай Эльшан оглы}
+\date{}
+\newcommand{\bars}[4]{#1 & \textcolor{ink}{\rule{#2em}{2.6mm}}\enspace #2 &
+\textcolor{ocean}{\rule{#3em}{2.6mm}}\enspace #3 & #4\\[6pt]}
+\begin{document}
+\begin{frame}[plain]
+{\large\bfseries\color{ocean} GFN-SR \quad / \quad 11 задач символьной регрессии}\par
+\vspace{7mm}
+{\huge\bfseries Какие слагаемые нужны\\[2pt] для восстановления формулы?}\par
+\vspace{6mm}
+{\Large $-3{,}19993x^2-0{,}000033x
+\quad\longrightarrow\quad\textcolor{ocean}{-3{,}19994x^2}$}\par
+\vspace{5mm}
+Генерация деревьев с помощью GFlowNet и повторная подгонка коэффициентов после удаления слагаемых.\par
+\vspace{7mm}
+{\bfseries Эйнуллаев Алтай Эльшан оглы}
+\end{frame}
+
+\begin{frame}{Как модель строит формулу}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\begin{block}{1. Обучение}
+Двухслойная LSTM выбирает операции дерева. Маски исключают запрещённые действия. BFGS подбирает коэффициенты на обучающих данных.
+\end{block}
+\small 2000 шагов Adam по 250 деревьев. Скорости обучения политики и $\log Z$ равны $0{,}0005$ и $0{,}05$.
+\column{.48\textwidth}
+\begin{block}{2. Генерация и отбор}
+Для каждой из 11 моделей генерируем 1024 дерева. Пробуем удалить по одному слагаемому и каждый раз повторяем BFGS.
+\end{block}
+\small Берём лучший вариант на валидации. За все шаги допускаем рост MSE на 1\% относительно исходного дерева.
+\end{columns}
+\vspace{4mm}
+\centering\alert{Степень награды $\beta=24$. Штраф за размер отключён.}\par
+\small Тестовые данные используем только для оценки результата.
+\end{frame}
+
+\begin{frame}{Три дерева сводятся к одному квадрату}
+Эталон $-3{,}2x^2$. Коэффициенты $a$ и $b$ подбираются для каждого дерева.
+\vspace{3mm}
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}lcl@{}}
+\toprule
+До отбора & Генераций & После отбора\\\midrule
+$ax^2+bx$ & 342 & $-3{,}19994x^2$\\
+$ax^2$ & 318 & $-3{,}19994x^2$\\
+$ax^2+by^2$ & 285 & $-3{,}19994x^2$\\\bottomrule
+\end{tabular}
+\end{center}
+\vspace{2mm}
+\textcolor{ink}{\rule{31.8mm}{3mm}}\quad 318 из 1024 до отбора\par
+\textcolor{ocean}{\rule{94.5mm}{3mm}}\quad 945 после\par
+\vspace{3mm}
+Медианная MSE на тесте в обоих случаях близка к $6{,}10\cdot10^{-7}$.
+\end{frame}
+
+\begin{frame}{В 9567 из 11\,258 случаев формула стала короче}
+\small Среднее число внешних слагаемых в пяти задачах. Последний столбец показывает изменение медианной тестовой MSE.\par
+\vspace{3mm}
+\begin{center}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Задача & До отбора & После отбора & MSE\\\midrule
+\bars{Квадрат и $y$}{5.49}{2.03}{$-3{,}9\%$}
+\bars{$(x-y)^2$ и логарифм}{8.97}{6.17}{$-48{,}7\%$}
+\bars{Рациональная сумма}{5.25}{2.71}{$+1{,}8\%$}
+\bars{Пружина}{5.13}{3.12}{$+1{,}1\%$}
+\bars{Фаза СВЧ}{4.13}{3.29}{$-48{,}2\%$}
+\bottomrule
+\end{tabular}
+\end{center}
+Медиана снизилась в семи задачах, выросла в трёх и почти не изменилась на квадрате. Для шести генераций отбор выполнить не удалось.
+\end{frame}
+
+\begin{frame}{Как проверить, что зависимость восстановлена}
+\begin{block}{Квадрат разности}
+\centering
+$1{,}7(x-y)^2 \quad\approx\quad 1{,}69929x^2-3{,}40016xy+1{,}70021y^2$
+\end{block}
+\medskip
+\begin{itemize}
+\item В этой задаче нет точных совпадений дерева с эталоном. Раскрытие скобок объясняет, почему найденная формула даёт близкие значения.
+\item В восьми задачах все 1024 исходных дерева различны. Сравнение групп после отбора помогает увидеть повторяющиеся наборы слагаемых.
+\item У каждой задачи один запуск обучения. Для оценки устойчивости частот нужны повторные запуски с разными seed.
+\end{itemize}
+\vfill
+\footnotesize\color{ocean}
+\href{https://github.com/Chessmatus/GFN-SR}{Код и результаты на GitHub}
+\hfill\href{https://arxiv.org/abs/2312.00396}{Li, Marinescu, Musslick. GFN-SR, 2023}
+\end{frame}
+\end{document}

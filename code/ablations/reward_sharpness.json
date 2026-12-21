@@ -1,0 +1,1109 @@
+{
+  "runs": [
+    {
+      "mode": "original",
+      "lr": 0.05,
+      "z": 30.361404418945312,
+      "z_hat": 30.324262812617235,
+      "gap": 0.037141606328077614,
+      "post_tb": 2.33264403678651,
+      "centered": 2.3312645378658803,
+      "hits": 0,
+      "nodes": 27.54296875,
+      "median": 1.3548465979972653,
+      "best": "((((exp(y) / (y / x)) * -0.0001147745) + (sin((x)²) * -3.410047)) + ((log1p((y)²) / ((x + 2) - cos(x))) * 0.03031092))",
+      "test": 0.0013916507120587795,
+      "distinct": 1024,
+      "mode_count": 1,
+      "most_common": null,
+      "binary": 0.9998820200562477,
+      "division": 0.63373863697052,
+      "square": 3.890089283231646e-05,
+      "x_after_square": 4.138206293191615e-07,
+      "target": 1.6097991952946457e-11,
+      "leaf": 4.935892775392858e-06,
+      "tb100": 1.219203699529171,
+      "tb100_sd": 1.180705683064302,
+      "hits_train": 101,
+      "ties": 1024,
+      "validation": 0.00115714687910725,
+      "finite": 1022,
+      "top5": [
+        [
+          "/ - + square x cos y / sin x x + / / x y + x 1 * - x y cos x",
+          1
+        ],
+        [
+          "/ + - / y x y / + y 1 y / / + x y + y 1 * / x y sin x",
+          1
+        ],
+        [
+          "/ / - - y x + x y + + x 2 y * + + x 1 sin y - * x y square y",
+          1
+        ],
+        [
+          "/ * / sin x * x y / sin x sin y + - sin x x + x y",
+          1
+        ],
+        [
+          "/ - + sin x log1p x / + x y - x y + - + x 2 sin y - / x y exp x",
+          1
+        ]
+      ],
+      "power": 1,
+      "seed": 17,
+      "baseline": 0.9992788059417811,
+      "with_square": 0,
+      "test_below_1e_minus_6": 0,
+      "extra": 0
+    },
+    {
+      "mode": "original",
+      "lr": 0.05,
+      "z": 25.796085357666016,
+      "z_hat": 25.789498130986885,
+      "gap": 0.006587226679130254,
+      "post_tb": 13.053942975460863,
+      "centered": 13.053899583905544,
+      "hits": 0,
+      "nodes": 27.8994140625,
+      "median": 1.354846952831884,
+      "best": "(((((x * y) * 0.000162752) + ((x)² * -3.199923)) + (((x / y) / sin(y)) * -1.178195e-08)) + ((((x * y) + 1) / ((x - y) * sin(y))) * -3.587172e-07))",
+      "test": 6.110797288944083e-07,
+      "distinct": 1024,
+      "mode_count": 1,
+      "most_common": null,
+      "binary": 0.999876007437706,
+      "division": 0.6350076198577881,
+      "square": 3.457860293565318e-05,
+      "x_after_square": 8.169463967533375e-07,
+      "target": 2.8248865073046242e-11,
+      "leaf": 3.771603246605082e-06,
+      "tb100": 11.470858628749847,
+      "tb100_sd": 19.688931621775332,
+      "hits_train": 175,
+      "ties": 1024,
+      "validation": 5.572169764251241e-07,
+      "finite": 1024,
+      "top5": [
+        [
+          "/ - + cos x cos y / sin x / y x / + + x 2 square x - x sin y",
+          1
+        ],
+        [
+          "/ + - / y x y / + y 1 x / / + x y + y 1 + / x y 1",
+          1
+        ],
+        [
+          "/ / - sin y log1p y * + y 2 - y x * + + x 1 sin y - * x y square y",
+          1
+        ],
+        [
+          "/ * / sin x * x y / sin x sin y + - sin x x + x y",
+          1
+        ],
+        [
+          "/ - + sin x log1p x / + x y - x y + / + x 2 sin y - / x y y",
+          1
+        ]
+      ],
+      "power": 4,
+      "seed": 17,
+      "baseline": 0.9992844074614887,
+      "with_square": 6,
+      "test_below_1e_minus_6": 6,
+      "extra": 0
+    },
+    {
+      "mode": "original",
+      "lr": 0.05,
+      "z": 22.508522033691406,
+      "z_hat": 22.581077617225674,
+      "gap": -0.0725555835342675,
+      "post_tb": 1.4315414849701602,
+      "centered": 1.4262771722681618,
+      "hits": 0,
+      "nodes": 32.6298828125,
+      "median": 6.074423835370729e-07,
+      "best": "(((((x - y) * (y - x)) * ((y - x) * (y / x))) * -1.588666e-07) + ((((x)² * -3.201951) + (log1p(x) * -0.00050886)) + (((x)² * exp(x)) * 0.001221236)))",
+      "test": 6.867569810502903e-07,
+      "distinct": 1024,
+      "mode_count": 1,
+      "most_common": null,
+      "binary": 0.999998192070052,
+      "division": 0.0002984098973684013,
+      "square": 2.2680954714360269e-07,
+      "x_after_square": 3.7253010987114976e-07,
+      "target": 8.449338551723203e-14,
+      "leaf": 2.4193489167601e-07,
+      "tb100": 38.12577762126923,
+      "tb100_sd": 86.67542444325608,
+      "hits_train": 287,
+      "ties": 1024,
+      "validation": 5.31924647313602e-07,
+      "finite": 1024,
+      "top5": [
+        [
+          "+ * + + x 2 + y 2 - x + x y + + square x square y / x sin y",
+          1
+        ],
+        [
+          "+ + / / x y y / square y x + + square x exp y / y x",
+          1
+        ],
+        [
+          "+ / - - y x + x 2 + + x 2 + y 2 + + square x sin y * * x y y",
+          1
+        ],
+        [
+          "+ * / sin x * x y / sin x sin y + + square x x + log1p x y",
+          1
+        ],
+        [
+          "+ * + + x y - x y + + x y cos x + + square x sin y log1p + x 1",
+          1
+        ]
+      ],
+      "power": 8,
+      "seed": 17,
+      "baseline": 0.9992894484912489,
+      "with_square": 1005,
+      "test_below_1e_minus_6": 937,
+      "extra": 0
+    },
+    {
+      "mode": "original",
+      "lr": 0.05,
+      "z": 20.518577575683594,
+      "z_hat": 18.784543922534795,
+      "gap": 1.7340336531487992,
+      "post_tb": 773.1322724509303,
+      "centered": 770.1253997406781,
+      "hits": 0,
+      "nodes": 30.26171875,
+      "median": 6.056290358918856e-07,
+      "best": "(((((x)² * -3.202083) + (log1p(x) * -0.0005479957)) + (((x)² * exp(x)) * 0.001295139)) + (((log1p(y) - log1p(x)) / (log1p(y))²) * -6.701256e-09))",
+      "test": 6.920983972886518e-07,
+      "distinct": 1024,
+      "mode_count": 1,
+      "most_common": null,
+      "binary": 0.9999926737673377,
+      "division": 2.635780219861772e-05,
+      "square": 2.2097231067164103e-06,
+      "x_after_square": 1.0947550643791715e-09,
+      "target": 2.4191055619534665e-15,
+      "leaf": 1.197832887100958e-06,
+      "tb100": 340.90682554602625,
+      "tb100_sd": 524.8258033639845,
+      "hits_train": 267,
+      "ties": 1024,
+      "validation": 5.321568697001404e-07,
+      "finite": 1023,
+      "top5": [
+        [
+          "+ + + square x cos y / sin x x * / square x exp x / square x x",
+          1
+        ],
+        [
+          "+ + + square x exp y / + y 1 y / / + x y + y 1 + x y",
+          1
+        ],
+        [
+          "+ + + square x log1p y * log1p y y * - square x + x 1 square sin y",
+          1
+        ],
+        [
+          "+ + + square x cos y * cos y log1p x * + x 2 cos x",
+          1
+        ],
+        [
+          "+ + + square x log1p x / square x sin y / / + y 1 cos x sin log1p y",
+          1
+        ]
+      ],
+      "power": 16,
+      "seed": 17,
+      "baseline": 0.999288396223745,
+      "with_square": 1023,
+      "test_below_1e_minus_6": 948,
+      "extra": 0
+    },
+    {
+      "mode": "original",
+      "lr": 0.05,
+      "z": 1.165676474571228,
+      "z_hat": 1.15003037841052,
+      "gap": 0.01564609616070811,
+      "post_tb": 0.06527405236269253,
+      "centered": 0.06502925203762241,
+      "hits": 318,
+      "nodes": 6.806640625,
+      "median": 6.100826122104721e-07,
+      "best": "((x)² * -3.199937)",
+      "test": 6.100826122104721e-07,
+      "distinct": 7,
+      "mode_count": 342,
+      "most_common": "+ square x x",
+      "binary": 0.6022964288538333,
+      "division": 1.6450817383883987e-06,
+      "square": 0.31441569328308105,
+      "x_after_square": 0.9964470267295837,
+      "target": 0.31329858272904687,
+      "leaf": 6.206321472745913e-06,
+      "tb100": 0.029296629679552096,
+      "tb100_sd": 0.16201237583151376,
+      "hits_train": 226454,
+      "ties": 1,
+      "validation": 5.61610875347659e-07,
+      "finite": 1024,
+      "top5": [
+        [
+          "+ square x x",
+          342
+        ],
+        [
+          "square x",
+          318
+        ],
+        [
+          "+ square x square y",
+          285
+        ],
+        [
+          "sin square x",
+          62
+        ],
+        [
+          "log1p square x",
+          14
+        ]
+      ],
+      "power": 24,
+      "seed": 17,
+      "baseline": 0.9992562357367859,
+      "with_square": 945,
+      "test_below_1e_minus_6": 945,
+      "extra": 627
+    },
+    {
+      "mode": "original",
+      "lr": 0.05,
+      "z": 1.1741772890090942,
+      "z_hat": 1.1566729329042573,
+      "gap": 0.017504356104836916,
+      "post_tb": 0.00035830105291051863,
+      "centered": 5.1898570265577215e-05,
+      "hits": 314,
+      "nodes": 6.859375,
+      "median": 6.100826118461869e-07,
+      "best": "((x)² * -3.199937)",
+      "test": 6.100826118461869e-07,
+      "distinct": 5,
+      "mode_count": 322,
+      "most_common": "+ square x square y",
+      "binary": 0.6055682313037778,
+      "division": 3.3119717954832595e-06,
+      "square": 0.305446982383728,
+      "x_after_square": 0.9997108578681946,
+      "target": 0.30535866479208806,
+      "leaf": 6.433659109461587e-06,
+      "tb100": 0.005074685493249547,
+      "tb100_sd": 0.035218205119394094,
+      "hits_train": 221604,
+      "ties": 1,
+      "validation": 5.616108756732416e-07,
+      "finite": 1024,
+      "top5": [
+        [
+          "+ square x square y",
+          322
+        ],
+        [
+          "square x",
+          314
+        ],
+        [
+          "+ square x x",
+          310
+        ],
+        [
+          "sin square x",
+          63
+        ],
+        [
+          "log1p square x",
+          15
+        ]
+      ],
+      "power": 24,
+      "seed": 18,
+      "baseline": 0.9992587106412106,
+      "with_square": 946,
+      "test_below_1e_minus_6": 946,
+      "extra": 632
+    },
+    {
+      "mode": "original",
+      "lr": 0.05,
+      "z": 1.1721928119659424,
+      "z_hat": 1.1566653494173806,
+      "gap": 0.015527462548561743,
+      "post_tb": 0.0003173989687244585,
+      "centered": 7.629687552747093e-05,
+      "hits": 314,
+      "nodes": 6.8583984375,
+      "median": 6.100826122098391e-07,
+      "best": "((x)² * -3.199937)",
+      "test": 6.100826122098391e-07,
+      "distinct": 5,
+      "mode_count": 318,
+      "most_common": "+ square x square y",
+      "binary": 0.6072217764167362,
+      "division": 1.2808172868972179e-06,
+      "square": 0.30574923753738403,
+      "x_after_square": 0.9990240335464478,
+      "target": 0.30545083653834837,
+      "leaf": 6.823751391493715e-06,
+      "tb100": 0.008499279517650393,
+      "tb100_sd": 0.02601943789025334,
+      "hits_train": 283355,
+      "ties": 1,
+      "validation": 5.616108753482292e-07,
+      "finite": 1024,
+      "top5": [
+        [
+          "+ square x square y",
+          318
+        ],
+        [
+          "+ square x x",
+          315
+        ],
+        [
+          "square x",
+          314
+        ],
+        [
+          "sin square x",
+          62
+        ],
+        [
+          "log1p square x",
+          15
+        ]
+      ],
+      "power": 24,
+      "seed": 19,
+      "baseline": 0.9992577838124169,
+      "with_square": 947,
+      "test_below_1e_minus_6": 947,
+      "extra": 633
+    },
+    {
+      "mode": "original",
+      "lr": 0.05,
+      "z": -0.024108760058879852,
+      "z_hat": -0.04547503228786809,
+      "gap": 0.021366272228988237,
+      "post_tb": 0.00045651758896323396,
+      "centered": 0.0,
+      "hits": 1024,
+      "nodes": 4.0,
+      "median": 6.100826115288225e-07,
+      "best": "((x)² * -3.199937)",
+      "test": 6.100826115288225e-07,
+      "distinct": 1,
+      "mode_count": 1024,
+      "most_common": "square x",
+      "binary": 3.048280423634253e-07,
+      "division": 7.4197319399615935e-09,
+      "square": 0.999995231628418,
+      "x_after_square": 0.9999861717224121,
+      "target": 0.9999814034167684,
+      "leaf": 2.7688792751945357e-06,
+      "tb100": 3.5635950225356305e-09,
+      "tb100_sd": 1.0262060928742122e-08,
+      "hits_train": 474648,
+      "ties": 1,
+      "validation": 5.616108759569141e-07,
+      "finite": 1024,
+      "top5": [
+        [
+          "square x",
+          1024
+        ]
+      ],
+      "power": 32,
+      "seed": 17,
+      "baseline": 0.9992583194042889,
+      "with_square": 1024,
+      "test_below_1e_minus_6": 1024,
+      "extra": 0
+    },
+    {
+      "mode": "original",
+      "lr": 0.05,
+      "z": -0.0240239929407835,
+      "z_hat": -0.04546013131403015,
+      "gap": 0.02143613837324665,
+      "post_tb": 0.0004595080283569775,
+      "centered": 0.0,
+      "hits": 1024,
+      "nodes": 4.0,
+      "median": 6.100826118461869e-07,
+      "best": "((x)² * -3.199937)",
+      "test": 6.100826118461869e-07,
+      "distinct": 1,
+      "mode_count": 1024,
+      "most_common": "square x",
+      "binary": 1.0919255899466407e-06,
+      "division": 2.151569056252356e-08,
+      "square": 0.999987006187439,
+      "x_after_square": 0.9999794960021973,
+      "target": 0.9999665024560613,
+      "leaf": 6.540536524823892e-06,
+      "tb100": 1.2557646892827345e-12,
+      "tb100_sd": 3.602453719434876e-12,
+      "hits_train": 473238,
+      "ties": 1,
+      "validation": 5.616108756732416e-07,
+      "finite": 1024,
+      "top5": [
+        [
+          "square x",
+          1024
+        ]
+      ],
+      "power": 32,
+      "seed": 18,
+      "baseline": 0.9992559337065795,
+      "with_square": 1024,
+      "test_below_1e_minus_6": 1024,
+      "extra": 0
+    },
+    {
+      "mode": "original",
+      "lr": 0.05,
+      "z": -0.024198226630687714,
+      "z_hat": -0.04545727033473668,
+      "gap": 0.021259043704048963,
+      "post_tb": 0.0004519469392106639,
+      "centered": 0.0,
+      "hits": 1024,
+      "nodes": 4.0,
+      "median": 6.100826125057074e-07,
+      "best": "((x)² * -3.199937)",
+      "test": 6.100826125057074e-07,
+      "distinct": 1,
+      "mode_count": 1024,
+      "most_common": "square x",
+      "binary": 8.514550060567672e-07,
+      "division": 1.628009016485521e-08,
+      "square": 0.9999847412109375,
+      "x_after_square": 0.9999788999557495,
+      "target": 0.9999636414886481,
+      "leaf": 9.875534175307621e-06,
+      "tb100": 0.029472921389996288,
+      "tb100_sd": 0.29316703532788996,
+      "hits_train": 468227,
+      "ties": 1,
+      "validation": 5.616108750837638e-07,
+      "finite": 1024,
+      "top5": [
+        [
+          "square x",
+          1024
+        ]
+      ],
+      "power": 32,
+      "seed": 19,
+      "baseline": 0.9992560209833375,
+      "with_square": 1024,
+      "test_below_1e_minus_6": 1024,
+      "extra": 0
+    },
+    {
+      "mode": "original",
+      "lr": 0.05,
+      "z": -0.04805009812116623,
+      "z_hat": -0.0909742639050819,
+      "gap": 0.04292416578391567,
+      "post_tb": 0.0018424840082450766,
+      "centered": 0.0,
+      "hits": 1024,
+      "nodes": 4.0,
+      "median": 6.100826115288225e-07,
+      "best": "((x)² * -3.199937)",
+      "test": 6.100826115288225e-07,
+      "distinct": 1,
+      "mode_count": 1024,
+      "most_common": "square x",
+      "binary": 3.865929625312958e-07,
+      "division": 2.6298909716615526e-09,
+      "square": 0.9999974966049194,
+      "x_after_square": 0.9999895095825195,
+      "target": 0.9999870062137006,
+      "leaf": 1.5707244571672163e-06,
+      "tb100": 1.3301969503725502e-05,
+      "tb100_sd": 2.8899082384392384e-05,
+      "hits_train": 469875,
+      "ties": 1,
+      "validation": 5.616108759569141e-07,
+      "finite": 1024,
+      "top5": [
+        [
+          "square x",
+          1024
+        ]
+      ],
+      "power": 64,
+      "seed": 17,
+      "baseline": 0.9992559932597974,
+      "with_square": 1024,
+      "test_below_1e_minus_6": 1024,
+      "extra": 0
+    }
+  ],
+  "probes": [
+    {
+      "power": 24,
+      "seed": 17,
+      "baseline": 0.9992562357367859,
+      "rows": [
+        {
+          "skeleton": "square x",
+          "formula": "((x)² * -3.199937)",
+          "train_mse": 5.603177552747286e-07,
+          "reward": 0.9821123763731033,
+          "probability": 0.31329756463446584,
+          "tb_residual": 0.023124161196727496
+        },
+        {
+          "skeleton": "+ square x x",
+          "formula": "(((x)² * -3.199934) + (x * -3.279013e-05))",
+          "train_mse": 5.600524058745928e-07,
+          "reward": 0.9821203091477267,
+          "probability": 0.3266669947835709,
+          "tb_residual": 0.06490394674949172
+        },
+        {
+          "skeleton": "+ square x y",
+          "formula": "(((x)² * -3.199937) + (y * -1.696539e-06))",
+          "train_mse": 5.603170492924624e-07,
+          "reward": 0.9821123974762785,
+          "probability": 8.204177714936626e-10,
+          "tb_residual": -19.737481433944982
+        },
+        {
+          "skeleton": "+ square x square y",
+          "formula": "(((x)² * -3.200005) + ((y)² * 0.000137456))",
+          "train_mse": 5.588107365820541e-07,
+          "reward": 0.9821574554414999,
+          "probability": 0.27562187350740586,
+          "tb_residual": -0.10504525966703446
+        },
+        {
+          "skeleton": "+ square x sin x",
+          "formula": "(((x)² * -3.199933) + (sin(x) * -4.917931e-05))",
+          "train_mse": 5.598106212210869e-07,
+          "reward": 0.9821275391341241,
+          "probability": 8.887538840323801e-08,
+          "tb_residual": -15.052320001899766
+        },
+        {
+          "skeleton": "+ square x sin y",
+          "formula": "(((x)² * -3.199938) + (sin(y) * -5.389389e-06))",
+          "train_mse": 5.603117539313571e-07,
+          "reward": 0.982112555765263,
+          "probability": 1.6281080201309563e-16,
+          "tb_residual": -35.17021703823217
+        },
+        {
+          "skeleton": "+ square x cos x",
+          "formula": "(((x)² * -3.200039) + (cos(x) * 6.442172e-05))",
+          "train_mse": 5.582980719711989e-07,
+          "reward": 0.982172804984526,
+          "probability": 2.5477397723344693e-09,
+          "tb_residual": -18.604394746428234
+        },
+        {
+          "skeleton": "+ square x cos y",
+          "formula": "(((x)² * -3.200063) + (cos(y) * 6.869962e-05))",
+          "train_mse": 5.585046554832003e-07,
+          "reward": 0.9821666188503451,
+          "probability": 4.666402748318942e-18,
+          "tb_residual": -38.72247240184853
+        },
+        {
+          "skeleton": "+ square x exp x",
+          "formula": "(((x)² * -3.200031) + (exp(x) * 3.507904e-05))",
+          "train_mse": 5.594148924558477e-07,
+          "reward": 0.9821393759348753,
+          "probability": 5.253080252391891e-09,
+          "tb_residual": -17.880752693068505
+        },
+        {
+          "skeleton": "+ square x exp y",
+          "formula": "(((x)² * -3.200024) + (exp(y) * 4.084591e-05))",
+          "train_mse": 5.587708889240801e-07,
+          "reward": 0.982158648247486,
+          "probability": 9.621372881219911e-18,
+          "tb_residual": -37.99886580626442
+        }
+      ],
+      "target_upper_bound": 0.09999739020766867,
+      "log_z_lower_bound": 2.2845616503080755,
+      "learned_log_z": 1.165676474571228
+    },
+    {
+      "power": 24,
+      "seed": 18,
+      "baseline": 0.9992587106412106,
+      "rows": [
+        {
+          "skeleton": "square x",
+          "formula": "((x)² * -3.199937)",
+          "train_mse": 5.603177552747286e-07,
+          "reward": 0.9820598370941391,
+          "probability": 0.305357691940055,
+          "tb_residual": 0.006008898526852005
+        },
+        {
+          "skeleton": "+ square x x",
+          "formula": "(((x)² * -3.199934) + (x * -3.279013e-05))",
+          "train_mse": 5.600524058745928e-07,
+          "reward": 0.9820677694434597,
+          "probability": 0.30098673728583913,
+          "tb_residual": -0.008416827012576983
+        },
+        {
+          "skeleton": "+ square x y",
+          "formula": "(((x)² * -3.199937) + (y * -1.696539e-06))",
+          "train_mse": 5.603170492924624e-07,
+          "reward": 0.9820598581961879,
+          "probability": 4.355238916819317e-09,
+          "tb_residual": -18.05960606169665
+        },
+        {
+          "skeleton": "+ square x square y",
+          "formula": "(((x)² * -3.200005) + ((y)² * 0.000137456))",
+          "train_mse": 5.588107365820541e-07,
+          "reward": 0.9821049137456918,
+          "probability": 0.3045712696882096,
+          "tb_residual": 0.0033842641217185776
+        },
+        {
+          "skeleton": "+ square x sin x",
+          "formula": "(((x)² * -3.199933) + (sin(x) * -4.917931e-05))",
+          "train_mse": 5.598106212210869e-07,
+          "reward": 0.982074999042234,
+          "probability": 2.2713518587004648e-08,
+          "tb_residual": -16.40804066846798
+        },
+        {
+          "skeleton": "+ square x sin y",
+          "formula": "(((x)² * -3.199938) + (sin(y) * -5.389389e-06))",
+          "train_mse": 5.603117539313571e-07,
+          "reward": 0.9820600164766854,
+          "probability": 2.6154614075452986e-16,
+          "tb_residual": -34.687640814543386
+        },
+        {
+          "skeleton": "+ square x cos x",
+          "formula": "(((x)² * -3.200039) + (cos(x) * 6.442172e-05))",
+          "train_mse": 5.582980719711989e-07,
+          "reward": 0.9821202624657746,
+          "probability": 2.223335528308257e-09,
+          "tb_residual": -18.732038478176587
+        },
+        {
+          "skeleton": "+ square x cos y",
+          "formula": "(((x)² * -3.200063) + (cos(y) * 6.869962e-05))",
+          "train_mse": 5.585046554832003e-07,
+          "reward": 0.9821140766632535,
+          "probability": 2.5589989236469208e-17,
+          "tb_residual": -37.01210534563375
+        },
+        {
+          "skeleton": "+ square x exp x",
+          "formula": "(((x)² * -3.200031) + (exp(x) * 3.507904e-05))",
+          "train_mse": 5.594148924558477e-07,
+          "reward": 0.982086835208373,
+          "probability": 4.4497212989951916e-08,
+          "tb_residual": -15.735586442521049
+        },
+        {
+          "skeleton": "+ square x exp y",
+          "formula": "(((x)² * -3.200024) + (exp(y) * 4.084591e-05))",
+          "train_mse": 5.587708889240801e-07,
+          "reward": 0.9821061064877264,
+          "probability": 5.12199704199811e-16,
+          "tb_residual": -34.01558386357598
+        }
+      ],
+      "target_upper_bound": 0.09999739020797455,
+      "log_z_lower_bound": 2.2845081526752096,
+      "learned_log_z": 1.1741772890090942
+    },
+    {
+      "power": 24,
+      "seed": 19,
+      "baseline": 0.9992577838124169,
+      "rows": [
+        {
+          "skeleton": "square x",
+          "formula": "((x)² * -3.199937)",
+          "train_mse": 5.603177552747286e-07,
+          "reward": 0.9820795122217215,
+          "probability": 0.30545027491972393,
+          "tb_residual": 0.0043075363570313635
+        },
+        {
+          "skeleton": "+ square x x",
+          "formula": "(((x)² * -3.199934) + (x * -3.279013e-05))",
+          "train_mse": 5.600524058745928e-07,
+          "reward": 0.9820874447303125,
+          "probability": 0.3065931753249685,
+          "tb_residual": 0.008034166965012728
+        },
+        {
+          "skeleton": "+ square x y",
+          "formula": "(((x)² * -3.199937) + (y * -1.696539e-06))",
+          "train_mse": 5.603170492924624e-07,
+          "reward": 0.9820795333241911,
+          "probability": 1.7505023871050438e-10,
+          "tb_residual": -21.27567231015034
+        },
+        {
+          "skeleton": "+ square x square y",
+          "formula": "(((x)² * -3.200005) + ((y)² * 0.000137456))",
+          "train_mse": 5.588107365820541e-07,
+          "reward": 0.9821245897783424,
+          "probability": 0.30061811253414195,
+          "tb_residual": -0.011684631733892798
+        },
+        {
+          "skeleton": "+ square x sin x",
+          "formula": "(((x)² * -3.199933) + (sin(x) * -4.917931e-05))",
+          "train_mse": 5.598106212210869e-07,
+          "reward": 0.9820946744742439,
+          "probability": 5.859630942258469e-09,
+          "tb_residual": -17.764918837088366
+        },
+        {
+          "skeleton": "+ square x sin y",
+          "formula": "(((x)² * -3.199938) + (sin(y) * -5.389389e-06))",
+          "train_mse": 5.603117539313571e-07,
+          "reward": 0.9820796916078663,
+          "probability": 2.7979611405668738e-18,
+          "tb_residual": -39.22736505249904
+        },
+        {
+          "skeleton": "+ square x cos x",
+          "formula": "(((x)² * -3.200039) + (cos(x) * 6.442172e-05))",
+          "train_mse": 5.582980719711989e-07,
+          "reward": 0.9821399388066043,
+          "probability": 4.724238569702508e-10,
+          "tb_residual": -20.282930242380054
+        },
+        {
+          "skeleton": "+ square x cos y",
+          "formula": "(((x)² * -3.200063) + (cos(y) * 6.869962e-05))",
+          "train_mse": 5.585046554832003e-07,
+          "reward": 0.9821337528798858,
+          "probability": 2.2535903709648303e-19,
+          "tb_residual": -41.74637151474417
+        },
+        {
+          "skeleton": "+ square x exp x",
+          "formula": "(((x)² * -3.200031) + (exp(x) * 3.507904e-05))",
+          "train_mse": 5.594148924558477e-07,
+          "reward": 0.982106510878034,
+          "probability": 2.668806765063322e-09,
+          "tb_residual": -18.55138604363708
+        },
+        {
+          "skeleton": "+ square x exp y",
+          "formula": "(((x)² * -3.200024) + (exp(y) * 4.084591e-05))",
+          "train_mse": 5.587708889240801e-07,
+          "reward": 0.9821257825443276,
+          "probability": 1.273117742804542e-18,
+          "tb_residual": -40.01483416354542
+        }
+      ],
+      "target_upper_bound": 0.09999739020786004,
+      "log_z_lower_bound": 2.284528187026351,
+      "learned_log_z": 1.1721928119659424
+    },
+    {
+      "power": 32,
+      "seed": 17,
+      "baseline": 0.9992583194042889,
+      "rows": [
+        {
+          "skeleton": "square x",
+          "formula": "((x)² * -3.199937)",
+          "train_mse": 5.603177552747286e-07,
+          "reward": 0.9761625993054399,
+          "probability": 0.999981403631065,
+          "tb_residual": -1.247804853877349e-06
+        },
+        {
+          "skeleton": "+ square x x",
+          "formula": "(((x)² * -3.199934) + (x * -3.279013e-05))",
+          "train_mse": 5.600524058745928e-07,
+          "reward": 0.9761731122742124,
+          "probability": 5.2270888362007724e-11,
+          "tb_residual": -23.674574948605166
+        },
+        {
+          "skeleton": "+ square x y",
+          "formula": "(((x)² * -3.199937) + (y * -1.696539e-06))",
+          "train_mse": 5.603170492924624e-07,
+          "reward": 0.976162627272546,
+          "probability": 9.005438485153962e-18,
+          "tb_residual": -39.24868568284274
+        },
+        {
+          "skeleton": "+ square x square y",
+          "formula": "(((x)² * -3.200005) + ((y)² * 0.000137456))",
+          "train_mse": 5.588107365820541e-07,
+          "reward": 0.9762223410538394,
+          "probability": 2.8906399515746555e-07,
+          "tb_residual": -15.056661586818638
+        },
+        {
+          "skeleton": "+ square x sin x",
+          "formula": "(((x)² * -3.199933) + (sin(x) * -4.917931e-05))",
+          "train_mse": 5.598106212210869e-07,
+          "reward": 0.9761826938922946,
+          "probability": 1.4090315516443136e-16,
+          "tb_residual": -36.4984620986424
+        },
+        {
+          "skeleton": "+ square x sin y",
+          "formula": "(((x)² * -3.199938) + (sin(y) * -5.389389e-06))",
+          "train_mse": 5.603117539313571e-07,
+          "reward": 0.9761628370459264,
+          "probability": 2.410754512814294e-23,
+          "tb_residual": -52.07950025931092
+        },
+        {
+          "skeleton": "+ square x cos x",
+          "formula": "(((x)² * -3.200039) + (cos(x) * 6.442172e-05))",
+          "train_mse": 5.582980719711989e-07,
+          "reward": 0.976242683487115,
+          "probability": 9.314901639626563e-18,
+          "tb_residual": -39.21498091694316
+        },
+        {
+          "skeleton": "+ square x cos y",
+          "formula": "(((x)² * -3.200063) + (cos(y) * 6.869962e-05))",
+          "train_mse": 5.585046554832003e-07,
+          "reward": 0.9762344851181326,
+          "probability": 1.5894766986597544e-24,
+          "tb_residual": -54.7986936799165
+        },
+        {
+          "skeleton": "+ square x exp x",
+          "formula": "(((x)² * -3.200031) + (exp(x) * 3.507904e-05))",
+          "train_mse": 5.594148924558477e-07,
+          "reward": 0.9761983807919445,
+          "probability": 4.619807486032886e-16,
+          "tb_residual": -35.311027759212806
+        },
+        {
+          "skeleton": "+ square x exp y",
+          "formula": "(((x)² * -3.200024) + (exp(y) * 4.084591e-05))",
+          "train_mse": 5.587708889240801e-07,
+          "reward": 0.9762239218512506,
+          "probability": 7.885375270177353e-23,
+          "tb_residual": -50.89449279596167
+        }
+      ],
+      "target_upper_bound": 0.09999652028034757,
+      "log_z_lower_bound": 2.278493782000131,
+      "learned_log_z": -0.024108760058879852
+    },
+    {
+      "power": 32,
+      "seed": 18,
+      "baseline": 0.9992559337065795,
+      "rows": [
+        {
+          "skeleton": "square x",
+          "formula": "((x)² * -3.199937)",
+          "train_mse": 5.603177552747286e-07,
+          "reward": 0.9762297217121534,
+          "probability": 0.9999665030453481,
+          "tb_residual": -1.407988254112369e-07
+        },
+        {
+          "skeleton": "+ square x x",
+          "formula": "(((x)² * -3.199934) + (x * -3.279013e-05))",
+          "train_mse": 5.600524058745928e-07,
+          "reward": 0.9762402354049982,
+          "probability": 2.381457403765015e-10,
+          "tb_residual": -22.158115688063035
+        },
+        {
+          "skeleton": "+ square x y",
+          "formula": "(((x)² * -3.199937) + (y * -1.696539e-06))",
+          "train_mse": 5.603170492924624e-07,
+          "reward": 0.9762297496811849,
+          "probability": 3.348978220865759e-17,
+          "tb_residual": -37.93525796221639
+        },
+        {
+          "skeleton": "+ square x square y",
+          "formula": "(((x)² * -3.200005) + ((y)² * 0.000137456))",
+          "train_mse": 5.588107365820541e-07,
+          "reward": 0.9762894675752438,
+          "probability": 1.0440952385263323e-06,
+          "tb_residual": -13.77238769005175
+        },
+        {
+          "skeleton": "+ square x sin x",
+          "formula": "(((x)² * -3.199933) + (sin(x) * -4.917931e-05))",
+          "train_mse": 5.598106212210869e-07,
+          "reward": 0.9762498176830131,
+          "probability": 5.752602441515298e-16,
+          "tb_residual": -35.09169636532306
+        },
+        {
+          "skeleton": "+ square x sin y",
+          "formula": "(((x)² * -3.199938) + (sin(y) * -5.389389e-06))",
+          "train_mse": 5.603117539313571e-07,
+          "reward": 0.9762299594690145,
+          "probability": 7.866327390730937e-23,
+          "tb_residual": -50.89683273155569
+        },
+        {
+          "skeleton": "+ square x cos x",
+          "formula": "(((x)² * -3.200039) + (cos(x) * 6.442172e-05))",
+          "train_mse": 5.582980719711989e-07,
+          "reward": 0.9763098114095922,
+          "probability": 2.814608993612641e-17,
+          "tb_residual": -38.109171909705
+        },
+        {
+          "skeleton": "+ square x cos y",
+          "formula": "(((x)² * -3.200063) + (cos(y) * 6.869962e-05))",
+          "train_mse": 5.585046554832003e-07,
+          "reward": 0.976301612475952,
+          "probability": 3.847907898361415e-24,
+          "tb_residual": -53.91455291608558
+        },
+        {
+          "skeleton": "+ square x exp x",
+          "formula": "(((x)² * -3.200031) + (exp(x) * 3.507904e-05))",
+          "train_mse": 5.594148924558477e-07,
+          "reward": 0.9762655056630924,
+          "probability": 3.7921274431377754e-16,
+          "tb_residual": -35.50843759352224
+        },
+        {
+          "skeleton": "+ square x exp y",
+          "formula": "(((x)² * -3.200024) + (exp(y) * 4.084591e-05))",
+          "train_mse": 5.587708889240801e-07,
+          "reward": 0.9762910484815278,
+          "probability": 5.1849454657019873e-23,
+          "tb_residual": -51.31372727627015
+        }
+      ],
+      "target_upper_bound": 0.09999652027995419,
+      "log_z_lower_bound": 2.278562541142295,
+      "learned_log_z": -0.0240239929407835
+    },
+    {
+      "power": 32,
+      "seed": 19,
+      "baseline": 0.9992560209833375,
+      "rows": [
+        {
+          "skeleton": "square x",
+          "formula": "((x)² * -3.199937)",
+          "train_mse": 5.603177552747286e-07,
+          "reward": 0.9762272660667972,
+          "probability": 0.9999636421659811,
+          "tb_residual": -0.00017472002684151486
+        },
+        {
+          "skeleton": "+ square x x",
+          "formula": "(((x)² * -3.199934) + (x * -3.279013e-05))",
+          "train_mse": 5.600524058745928e-07,
+          "reward": 0.9762377797331542,
+          "probability": 1.656763963638333e-10,
+          "tb_residual": -22.521133780823437
+        },
+        {
+          "skeleton": "+ square x y",
+          "formula": "(((x)² * -3.199937) + (y * -1.696539e-06))",
+          "train_mse": 5.603170492924624e-07,
+          "reward": 0.9762272940357571,
+          "probability": 1.8086241596279514e-17,
+          "tb_residual": -38.55151854765261
+        },
+        {
+          "skeleton": "+ square x square y",
+          "formula": "(((x)² * -3.200005) + ((y)² * 0.000137456))",
+          "train_mse": 5.588107365820541e-07,
+          "reward": 0.9762870117793511,
+          "probability": 8.005531477569115e-07,
+          "tb_residual": -14.038162473790939
+        },
+        {
+          "skeleton": "+ square x sin x",
+          "formula": "(((x)² * -3.199933) + (sin(x) * -4.917931e-05))",
+          "train_mse": 5.598106212210869e-07,
+          "reward": 0.9762473619870239,
+          "probability": 2.747543785393534e-16,
+          "tb_residual": -35.830813090895916
+        },
+        {
+          "skeleton": "+ square x sin y",
+          "formula": "(((x)² * -3.199938) + (sin(y) * -5.389389e-06))",
+          "train_mse": 5.603117539313571e-07,
+          "reward": 0.9762275038230616,
+          "probability": 2.920431293962486e-23,
+          "tb_residual": -51.887864435155976
+        },
+        {
+          "skeleton": "+ square x cos x",
+          "formula": "(((x)² * -3.200039) + (cos(x) * 6.442172e-05))",
+          "train_mse": 5.582980719711989e-07,
+          "reward": 0.9763073555624449,
+          "probability": 4.139776630365346e-17,
+          "tb_residual": -37.72352514650807
+        },
+        {
+          "skeleton": "+ square x cos y",
+          "formula": "(((x)² * -3.200063) + (cos(y) * 6.869962e-05))",
+          "train_mse": 5.585046554832003e-07,
+          "reward": 0.976299156649461,
+          "probability": 4.399816346867251e-24,
+          "tb_residual": -53.780691431209
+        },
+        {
+          "skeleton": "+ square x exp x",
+          "formula": "(((x)² * -3.200031) + (exp(x) * 3.507904e-05))",
+          "train_mse": 5.594148924558477e-07,
+          "reward": 0.9762630499275796,
+          "probability": 3.552183037407611e-16,
+          "tb_residual": -35.573974149417296
+        },
+        {
+          "skeleton": "+ square x exp y",
+          "formula": "(((x)² * -3.200024) + (exp(y) * 4.084591e-05))",
+          "train_mse": 5.587708889240801e-07,
+          "reward": 0.9762885926816577,
+          "probability": 3.775428327576974e-23,
+          "tb_residual": -51.631144477917054
+        }
+      ],
+      "target_upper_bound": 0.09999652027996848,
+      "log_z_lower_bound": 2.2785600257009704,
+      "learned_log_z": -0.024198226630687714
+    }
+  ]
+}

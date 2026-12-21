@@ -1,0 +1,5 @@
+project = "GFN-SR"
+author = "Эйнуллаев Алтай Эльшан оглы"
+language = "ru"
+html_theme = "alabaster"
+html_title = "GFN-SR · Символьная регрессия"

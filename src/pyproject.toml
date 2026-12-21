@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=70.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "symbolic-gfn"
+version = "0.1.0"
+description = "Symbolic regression with trajectory balance, BFGS and term selection"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "torch>=2.6"]
+
+[project.optional-dependencies]
+notebook = ["ipython", "matplotlib>=3.6", "matplotlib-inline", "ipykernel"]
+
+[tool.setuptools]
+packages = ["symbolic_gfn"]

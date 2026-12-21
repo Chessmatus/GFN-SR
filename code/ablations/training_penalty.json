@@ -1,0 +1,1138 @@
+[
+  {
+    "title": "Квадрат",
+    "task": "synthetic_holdout_square",
+    "reward": "RMSE",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "xscale": [
+      1.0,
+      1.0
+    ],
+    "yscale": 1.0,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 818,
+        "hits": 7,
+        "mean_nodes": 12.568359375,
+        "median_test": 1.0909417999739963,
+        "finite": 912
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 796,
+        "hits": 8,
+        "mean_nodes": 13.287109375,
+        "median_test": 1.0251112833159866,
+        "finite": 955
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 801,
+        "hits": 12,
+        "mean_nodes": 13.0673828125,
+        "median_test": 0.9630119596102175,
+        "finite": 935
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 805,
+        "hits": 9,
+        "mean_nodes": 11.447265625,
+        "median_test": 1.0117660576270433,
+        "finite": 966
+      }
+    ]
+  },
+  {
+    "title": "Квадрат",
+    "task": "synthetic_holdout_square",
+    "reward": "J",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "xscale": [
+      1.0,
+      1.0
+    ],
+    "yscale": 1.0,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 848,
+        "hits": 5,
+        "mean_nodes": 13.107421875,
+        "median_test": 1.275319024291314,
+        "finite": 911
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 844,
+        "hits": 6,
+        "mean_nodes": 11.8056640625,
+        "median_test": 0.9970774888973559,
+        "finite": 947
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 817,
+        "hits": 3,
+        "mean_nodes": 10.90234375,
+        "median_test": 0.9753801510145531,
+        "finite": 945
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 829,
+        "hits": 3,
+        "mean_nodes": 11.8408203125,
+        "median_test": 0.9122461045008188,
+        "finite": 970
+      }
+    ]
+  },
+  {
+    "title": "Квадрат и линейный член",
+    "task": "synthetic_holdout_square_y",
+    "reward": "RMSE",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "xscale": [
+      1.0,
+      1.0
+    ],
+    "yscale": 1.0,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 777,
+        "hits": 0,
+        "mean_nodes": 10.8017578125,
+        "median_test": 0.2914672975797894,
+        "finite": 957
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 807,
+        "hits": 0,
+        "mean_nodes": 12.642578125,
+        "median_test": 0.2505751051369951,
+        "finite": 964
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 810,
+        "hits": 0,
+        "mean_nodes": 10.8984375,
+        "median_test": 0.3163049575672373,
+        "finite": 933
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 794,
+        "hits": 0,
+        "mean_nodes": 10.9638671875,
+        "median_test": 0.29802532038013424,
+        "finite": 953
+      }
+    ]
+  },
+  {
+    "title": "Квадрат и линейный член",
+    "task": "synthetic_holdout_square_y",
+    "reward": "J",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "xscale": [
+      1.0,
+      1.0
+    ],
+    "yscale": 1.0,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 784,
+        "hits": 0,
+        "mean_nodes": 11.2685546875,
+        "median_test": 0.2545516161499983,
+        "finite": 973
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 775,
+        "hits": 0,
+        "mean_nodes": 11.1572265625,
+        "median_test": 0.2475624051875559,
+        "finite": 981
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 783,
+        "hits": 0,
+        "mean_nodes": 10.373046875,
+        "median_test": 0.2480915400764994,
+        "finite": 986
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 799,
+        "hits": 0,
+        "mean_nodes": 10.6416015625,
+        "median_test": 0.25208171113637506,
+        "finite": 972
+      }
+    ]
+  },
+  {
+    "title": "Квадрат разности и логарифм",
+    "task": "synthetic_holdout_square_difference_log",
+    "reward": "RMSE",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "xscale": [
+      1.0,
+      1.0
+    ],
+    "yscale": 1.0,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 810,
+        "hits": 0,
+        "mean_nodes": 11.7412109375,
+        "median_test": 1.4121364961452156,
+        "finite": 947
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 793,
+        "hits": 0,
+        "mean_nodes": 11.77734375,
+        "median_test": 1.412136491283161,
+        "finite": 965
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 811,
+        "hits": 0,
+        "mean_nodes": 12.2705078125,
+        "median_test": 1.4121364994682686,
+        "finite": 972
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 749,
+        "hits": 0,
+        "mean_nodes": 11.6240234375,
+        "median_test": 1.412136499295248,
+        "finite": 991
+      }
+    ]
+  },
+  {
+    "title": "Квадрат разности и логарифм",
+    "task": "synthetic_holdout_square_difference_log",
+    "reward": "J",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "xscale": [
+      1.0,
+      1.0
+    ],
+    "yscale": 1.0,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 771,
+        "hits": 0,
+        "mean_nodes": 10.751953125,
+        "median_test": 1.4121364895356854,
+        "finite": 988
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 762,
+        "hits": 0,
+        "mean_nodes": 10.8427734375,
+        "median_test": 1.4121365021007861,
+        "finite": 975
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 759,
+        "hits": 0,
+        "mean_nodes": 9.6640625,
+        "median_test": 1.4121364970024866,
+        "finite": 971
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 771,
+        "hits": 0,
+        "mean_nodes": 10.9599609375,
+        "median_test": 1.4121364917618635,
+        "finite": 975
+      }
+    ]
+  },
+  {
+    "title": "Рациональная сумма",
+    "task": "synthetic_holdout_rational_sum",
+    "reward": "RMSE",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "xscale": [
+      1.0,
+      1.0
+    ],
+    "yscale": 1.0,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 814,
+        "hits": 0,
+        "mean_nodes": 11.8330078125,
+        "median_test": 1.0190743520010521,
+        "finite": 935
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 862,
+        "hits": 0,
+        "mean_nodes": 11.53125,
+        "median_test": 1.1421384672171448,
+        "finite": 965
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 828,
+        "hits": 0,
+        "mean_nodes": 12.029296875,
+        "median_test": 1.0559883615634689,
+        "finite": 943
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 801,
+        "hits": 0,
+        "mean_nodes": 11.943359375,
+        "median_test": 1.0555816647397114,
+        "finite": 976
+      }
+    ]
+  },
+  {
+    "title": "Рациональная сумма",
+    "task": "synthetic_holdout_rational_sum",
+    "reward": "J",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "xscale": [
+      1.0,
+      1.0
+    ],
+    "yscale": 1.0,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 791,
+        "hits": 0,
+        "mean_nodes": 10.56640625,
+        "median_test": 1.0573750272717466,
+        "finite": 992
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 795,
+        "hits": 0,
+        "mean_nodes": 10.8173828125,
+        "median_test": 1.059199816405806,
+        "finite": 981
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 800,
+        "hits": 0,
+        "mean_nodes": 11.1015625,
+        "median_test": 1.1260628244462432,
+        "finite": 977
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 807,
+        "hits": 0,
+        "mean_nodes": 10.615234375,
+        "median_test": 1.0915338387769427,
+        "finite": 985
+      }
+    ]
+  },
+  {
+    "title": "Произведение",
+    "task": "synthetic_holdout_product",
+    "reward": "RMSE",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "xscale": [
+      1.0,
+      1.0
+    ],
+    "yscale": 1.0,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 835,
+        "hits": 2,
+        "mean_nodes": 13.2099609375,
+        "median_test": 0.0755568556994856,
+        "finite": 932
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 823,
+        "hits": 5,
+        "mean_nodes": 11.685546875,
+        "median_test": 0.07567584673102991,
+        "finite": 935
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 812,
+        "hits": 3,
+        "mean_nodes": 10.7216796875,
+        "median_test": 0.07530629395429692,
+        "finite": 928
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 822,
+        "hits": 7,
+        "mean_nodes": 12.056640625,
+        "median_test": 0.07562279711406616,
+        "finite": 929
+      }
+    ]
+  },
+  {
+    "title": "Произведение",
+    "task": "synthetic_holdout_product",
+    "reward": "J",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "xscale": [
+      1.0,
+      1.0
+    ],
+    "yscale": 1.0,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 834,
+        "hits": 1,
+        "mean_nodes": 11.232421875,
+        "median_test": 0.0756005591989403,
+        "finite": 950
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 842,
+        "hits": 4,
+        "mean_nodes": 11.359375,
+        "median_test": 0.0756077085698978,
+        "finite": 960
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 830,
+        "hits": 7,
+        "mean_nodes": 12.146484375,
+        "median_test": 0.07536476813561838,
+        "finite": 964
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 812,
+        "hits": 1,
+        "mean_nodes": 11.7099609375,
+        "median_test": 0.075607707644543,
+        "finite": 981
+      }
+    ]
+  },
+  {
+    "title": "Квадрат разности",
+    "task": "synthetic_holdout_square_difference",
+    "reward": "RMSE",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "xscale": [
+      1.0,
+      1.0
+    ],
+    "yscale": 1.0,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 828,
+        "hits": 1,
+        "mean_nodes": 12.7568359375,
+        "median_test": 1.2355231595081766,
+        "finite": 945
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 804,
+        "hits": 1,
+        "mean_nodes": 11.791015625,
+        "median_test": 1.2333346709767041,
+        "finite": 939
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 821,
+        "hits": 0,
+        "mean_nodes": 12.40625,
+        "median_test": 1.2936415356973279,
+        "finite": 965
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 795,
+        "hits": 0,
+        "mean_nodes": 11.55859375,
+        "median_test": 1.3063800419648517,
+        "finite": 956
+      }
+    ]
+  },
+  {
+    "title": "Квадрат разности",
+    "task": "synthetic_holdout_square_difference",
+    "reward": "J",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "xscale": [
+      1.0,
+      1.0
+    ],
+    "yscale": 1.0,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 796,
+        "hits": 1,
+        "mean_nodes": 11.6435546875,
+        "median_test": 1.1964753127352323,
+        "finite": 991
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 794,
+        "hits": 2,
+        "mean_nodes": 11.0888671875,
+        "median_test": 1.229477928429438,
+        "finite": 972
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 730,
+        "hits": 0,
+        "mean_nodes": 11.0302734375,
+        "median_test": 1.2212585585123015,
+        "finite": 999
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 764,
+        "hits": 0,
+        "mean_nodes": 10.216796875,
+        "median_test": 1.2198131489340054,
+        "finite": 984
+      }
+    ]
+  },
+  {
+    "title": "Пружина",
+    "task": "t05_spring_measurement",
+    "reward": "RMSE",
+    "variables": [
+      "Q",
+      "V"
+    ],
+    "xscale": [
+      68.63874254688285,
+      170.32540812422033
+    ],
+    "yscale": 414.33842185144766,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 805,
+        "hits": 5,
+        "mean_nodes": 14.310546875,
+        "median_test": 128329.10617146097,
+        "finite": 948
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 785,
+        "hits": 11,
+        "mean_nodes": 12.1083984375,
+        "median_test": 132602.5130753282,
+        "finite": 977
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 794,
+        "hits": 3,
+        "mean_nodes": 13.146484375,
+        "median_test": 135728.12088321208,
+        "finite": 965
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 800,
+        "hits": 11,
+        "mean_nodes": 11.57421875,
+        "median_test": 139480.22605433874,
+        "finite": 953
+      }
+    ]
+  },
+  {
+    "title": "Пружина",
+    "task": "t05_spring_measurement",
+    "reward": "J",
+    "variables": [
+      "Q",
+      "V"
+    ],
+    "xscale": [
+      68.63874254688285,
+      170.32540812422033
+    ],
+    "yscale": 414.33842185144766,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 729,
+        "hits": 15,
+        "mean_nodes": 10.263671875,
+        "median_test": 110617.46341959646,
+        "finite": 985
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 720,
+        "hits": 10,
+        "mean_nodes": 10.7216796875,
+        "median_test": 115274.42581817434,
+        "finite": 973
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 708,
+        "hits": 11,
+        "mean_nodes": 11.458984375,
+        "median_test": 108132.99367178691,
+        "finite": 995
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 718,
+        "hits": 10,
+        "mean_nodes": 9.3427734375,
+        "median_test": 122247.85908766679,
+        "finite": 969
+      }
+    ]
+  },
+  {
+    "title": "Маятник",
+    "task": "t09_pendulum_measurement",
+    "reward": "RMSE",
+    "variables": [
+      "Q",
+      "V"
+    ],
+    "xscale": [
+      1.0,
+      0.8852840588779827
+    ],
+    "yscale": 0.8958985178355658,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 773,
+        "hits": 1,
+        "mean_nodes": 11.470703125,
+        "median_test": 0.4809179998988622,
+        "finite": 930
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 782,
+        "hits": 0,
+        "mean_nodes": 10.9404296875,
+        "median_test": 0.4806594646560649,
+        "finite": 916
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 771,
+        "hits": 0,
+        "mean_nodes": 11.4482421875,
+        "median_test": 0.45696014397725393,
+        "finite": 926
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 775,
+        "hits": 0,
+        "mean_nodes": 11.3115234375,
+        "median_test": 0.46703050210960195,
+        "finite": 952
+      }
+    ]
+  },
+  {
+    "title": "Маятник",
+    "task": "t09_pendulum_measurement",
+    "reward": "J",
+    "variables": [
+      "Q",
+      "V"
+    ],
+    "xscale": [
+      1.0,
+      0.8852840588779827
+    ],
+    "yscale": 0.8958985178355658,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 808,
+        "hits": 0,
+        "mean_nodes": 12.3125,
+        "median_test": 0.42222886705510837,
+        "finite": 983
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 819,
+        "hits": 0,
+        "mean_nodes": 12.5556640625,
+        "median_test": 0.4238641814929937,
+        "finite": 984
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 767,
+        "hits": 0,
+        "mean_nodes": 10.9091796875,
+        "median_test": 0.44170002326648394,
+        "finite": 969
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 773,
+        "hits": 0,
+        "mean_nodes": 11.220703125,
+        "median_test": 0.46946970991050335,
+        "finite": 942
+      }
+    ]
+  },
+  {
+    "title": "След ротора",
+    "task": "wake",
+    "reward": "RMSE",
+    "variables": [
+      "A",
+      "B"
+    ],
+    "xscale": [
+      8.242270847074845,
+      8.242270847074845
+    ],
+    "yscale": 8.242270847074845,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 763,
+        "hits": 11,
+        "mean_nodes": 10.0517578125,
+        "median_test": 74.828547384038,
+        "finite": 894
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 783,
+        "hits": 10,
+        "mean_nodes": 11.5927734375,
+        "median_test": 74.56833257846654,
+        "finite": 858
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 790,
+        "hits": 11,
+        "mean_nodes": 12.9248046875,
+        "median_test": 74.6763295913982,
+        "finite": 839
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 735,
+        "hits": 8,
+        "mean_nodes": 9.8828125,
+        "median_test": 74.68361648205396,
+        "finite": 862
+      }
+    ]
+  },
+  {
+    "title": "След ротора",
+    "task": "wake",
+    "reward": "J",
+    "variables": [
+      "A",
+      "B"
+    ],
+    "xscale": [
+      8.242270847074845,
+      8.242270847074845
+    ],
+    "yscale": 8.242270847074845,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 797,
+        "hits": 8,
+        "mean_nodes": 11.650390625,
+        "median_test": 74.75487904833064,
+        "finite": 861
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 781,
+        "hits": 6,
+        "mean_nodes": 10.6640625,
+        "median_test": 74.76383122188713,
+        "finite": 900
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 779,
+        "hits": 11,
+        "mean_nodes": 11.0244140625,
+        "median_test": 74.82364139907227,
+        "finite": 863
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 770,
+        "hits": 8,
+        "mean_nodes": 10.33203125,
+        "median_test": 74.80947935669889,
+        "finite": 889
+      }
+    ]
+  },
+  {
+    "title": "Затухание СВЧ",
+    "task": "attenuation",
+    "reward": "RMSE",
+    "variables": [
+      "U"
+    ],
+    "xscale": [
+      1.0
+    ],
+    "yscale": 0.06572953132866201,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 913,
+        "hits": 0,
+        "mean_nodes": 14.3681640625,
+        "median_test": 9.527904663746061e-05,
+        "finite": 986
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 886,
+        "hits": 0,
+        "mean_nodes": 12.6201171875,
+        "median_test": 0.00010608403633079851,
+        "finite": 972
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 896,
+        "hits": 0,
+        "mean_nodes": 12.71875,
+        "median_test": 0.00010926073852028818,
+        "finite": 971
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 905,
+        "hits": 0,
+        "mean_nodes": 13.2744140625,
+        "median_test": 0.00010608403656180509,
+        "finite": 996
+      }
+    ]
+  },
+  {
+    "title": "Затухание СВЧ",
+    "task": "attenuation",
+    "reward": "J",
+    "variables": [
+      "U"
+    ],
+    "xscale": [
+      1.0
+    ],
+    "yscale": 0.06572953132866201,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 912,
+        "hits": 1,
+        "mean_nodes": 13.044921875,
+        "median_test": 0.00014360743223541328,
+        "finite": 992
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 899,
+        "hits": 0,
+        "mean_nodes": 12.2353515625,
+        "median_test": 0.00015169255458147624,
+        "finite": 969
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 913,
+        "hits": 0,
+        "mean_nodes": 12.6416015625,
+        "median_test": 0.0001928194233342252,
+        "finite": 982
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 910,
+        "hits": 0,
+        "mean_nodes": 12.4794921875,
+        "median_test": 0.00017145637603256395,
+        "finite": 978
+      }
+    ]
+  },
+  {
+    "title": "Фаза СВЧ",
+    "task": "phase",
+    "reward": "RMSE",
+    "variables": [
+      "U"
+    ],
+    "xscale": [
+      1.0
+    ],
+    "yscale": 239.12340718863342,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 894,
+        "hits": 0,
+        "mean_nodes": 12.2587890625,
+        "median_test": 2869.445777142188,
+        "finite": 981
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 879,
+        "hits": 0,
+        "mean_nodes": 12.623046875,
+        "median_test": 2404.462238715536,
+        "finite": 990
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 915,
+        "hits": 0,
+        "mean_nodes": 12.9775390625,
+        "median_test": 2538.8478156982746,
+        "finite": 978
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 901,
+        "hits": 0,
+        "mean_nodes": 12.3642578125,
+        "median_test": 2603.5444569994243,
+        "finite": 987
+      }
+    ]
+  },
+  {
+    "title": "Фаза СВЧ",
+    "task": "phase",
+    "reward": "J",
+    "variables": [
+      "U"
+    ],
+    "xscale": [
+      1.0
+    ],
+    "yscale": 239.12340718863342,
+    "runs": [
+      {
+        "penalty": 0.0,
+        "draws": 1024,
+        "distinct": 924,
+        "hits": 0,
+        "mean_nodes": 13.0458984375,
+        "median_test": 3547.063246724175,
+        "finite": 977
+      },
+      {
+        "penalty": 0.02,
+        "draws": 1024,
+        "distinct": 900,
+        "hits": 0,
+        "mean_nodes": 13.4482421875,
+        "median_test": 3560.4790567350333,
+        "finite": 991
+      },
+      {
+        "penalty": 0.05,
+        "draws": 1024,
+        "distinct": 927,
+        "hits": 0,
+        "mean_nodes": 12.6484375,
+        "median_test": 4009.4155618001087,
+        "finite": 962
+      },
+      {
+        "penalty": 0.1,
+        "draws": 1024,
+        "distinct": 901,
+        "hits": 0,
+        "mean_nodes": 11.84375,
+        "median_test": 3401.012260219993,
+        "finite": 977
+      }
+    ]
+  }
+]
