@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GFN-SR · Отбор слагаемых</title>
+<style>
+:root{--green:#00695a;--red:#ad3b1b;color:#183348;font:16px/1.5 system-ui,sans-serif}
+body{max-width:920px;margin:4vw auto;padding:0 12px}
+h3{font-size:1.55rem;margin:0}
+.viz-controls{display:flex;flex-wrap:wrap;gap:12px}
+select{font:inherit;padding:.25rem .4rem;color:inherit;background:white;border:1px solid #aebac4;border-radius:4px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:.45em;border-bottom:1px solid #cdd8dd;text-align:left}
+th{background:#e5efef}
+.text-end{text-align:right}
+.text-muted{font-size:.875rem;color:#3f5c69}
+#prune-counts{font-weight:600}
+.wrap{overflow-x:auto}
+@media(max-width:600px){table{font-size:.8rem}td,th{padding:.3em}}
+</style></head>
+<body>
+<div id="sr-pruning-11">
+  <style>
+    #sr-pruning-11 {display:grid;gap:12px}
+    #sr-pruning-11 .valuepair {display:flex;flex-wrap:wrap;justify-content:flex-end;column-gap:4px}
+    #sr-pruning-11 .better {color:var(--green)}
+    #sr-pruning-11 .worse {color:var(--red)}
+    #sr-pruning-11 .v-change {font-size:12px;font-variant-numeric:tabular-nums}
+    @container (max-width:480px) {#sr-pruning-11 .v-start {display:none}}
+    #sr-pruning-11 .wrap {container-type:inline-size}
+  </style>
+  <h3>Сложность и тестовая MSE</h3>
+  <div class="viz-controls">
+    <label class="form-label">Награда
+      <select class="form-select" id="prune-mode"><option value="J">J</option><option value="RMSE">RMSE</option></select>
+    </label>
+    <label class="form-label">Этап
+      <select class="form-select" id="prune-step"><option value="4">До остановки</option><option value="3">Первое удаление</option></select>
+    </label>
+  </div>
+  <div class="tabular-nums" aria-live="polite" id="prune-counts"></div>
+  <div class="wrap">
+    <table class="table table-sm">
+      <thead><tr><th>Задача</th><th class="text-end">Члены</th><th class="text-end">Узлы</th><th class="text-end v-start">MSE до</th><th class="text-end">MSE после</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <div class="text-small text-muted">Изменения относительно исходной формулы · Допуск на validation +1%</div>
+</div>
+<script>
+(()=>{
+const root=document.getElementById("sr-pruning-11")
+const mode=root.querySelector("#prune-mode"),step=root.querySelector("#prune-step")
+const data=[["Квадрат", "RMSE", [1, 4, 6.100827437543085e-07], [1, 4, 6.100827437543085e-07], [1, 4, 6.100827437543085e-07]], ["Квадрат", "J", [6, 37, 6.110028337956304e-07], [5, 33, 6.112440702985342e-07], [1, 4, 6.100826123962014e-07]], ["Квадрат и линейный член", "RMSE", [3, 12, 2.4626867858077356e-07], [2, 8, 2.3858516105470487e-07], [2, 8, 2.3858516105470487e-07]], ["Квадрат и линейный член", "J", [4, 21, 2.4745857519744765e-07], [3, 17, 2.3834655378266882e-07], [2, 8, 2.3858515077155983e-07]], ["Квадрат разности и логарифм", "RMSE", [8, 39, 3.868680926943479e-05], [7, 34, 3.75800264053979e-05], [7, 34, 3.75800264053979e-05]], ["Квадрат разности и логарифм", "J", [4, 24, 0.23148463999085345], [3, 19, 0.2234413345436051], [3, 19, 0.2234413345436051]], ["Рациональная сумма", "RMSE", [5, 23, 0.019117503265252696], [4, 17, 0.019116834808503395], [3, 12, 0.01932047000232453]], ["Рациональная сумма", "J", [6, 33, 0.010292834316980195], [6, 33, 0.010292834316980195], [6, 33, 0.010292834316980195]], ["Произведение", "RMSE", [1, 5, 7.268599815618221e-08], [1, 5, 7.268599815618221e-08], [1, 5, 7.268599815618221e-08]], ["Произведение", "J", [1, 5, 7.268599815618221e-08], [1, 5, 7.268599815618221e-08], [1, 5, 7.268599815618221e-08]], ["Квадрат разности", "RMSE", [1, 6, 1.0689470443820074e-06], [1, 6, 1.0689470443820074e-06], [1, 6, 1.0689470443820074e-06]], ["Квадрат разности", "J", [1, 6, 1.0689470443820074e-06], [1, 6, 1.0689470443820074e-06], [1, 6, 1.0689470443820074e-06]], ["Пружина", "RMSE", [6, 33, 109.85696341778777], [5, 28, 115.86624639631007], [4, 23, 115.86024971576971]], ["Пружина", "J", [4, 23, 122.04262683132492], [4, 23, 122.04262683132492], [4, 23, 122.04262683132492]], ["Маятник", "RMSE", [4, 23, 0.0006093435506980696], [4, 23, 0.0006093435506980696], [4, 23, 0.0006093435506980696]], ["Маятник", "J", [6, 30, 0.0002559396697174183], [5, 24, 0.00027612746279424404], [5, 24, 0.00027612746279424404]], ["След ротора", "RMSE", [4, 22, 0.0015125599981571163], [4, 22, 0.0015125599981571163], [4, 22, 0.0015125599981571163]], ["След ротора", "J", [6, 31, 0.0011001269660919344], [5, 24, 0.0010995090532862118], [5, 24, 0.0010995090532862118]], ["Затухание СВЧ", "RMSE", [1, 17, 9.036556288219044e-06], [1, 17, 9.036556288219044e-06], [1, 17, 9.036556288219044e-06]], ["Затухание СВЧ", "J", [1, 19, 3.0923161631444364e-06], [1, 19, 3.0923161631444364e-06], [1, 19, 3.0923161631444364e-06]], ["Фаза СВЧ", "RMSE", [3, 18, 0.00017759084798317035], [3, 18, 0.00017759084798317035], [3, 18, 0.00017759084798317035]], ["Фаза СВЧ", "J", [5, 29, 0.0001806499616294941], [4, 22, 0.00017961754043447828], [4, 22, 0.00017961754043447828]]]
+const fmt=x=>Number(x.toPrecision(5)).toString()
+function render(){
+  const rows=data.filter(r=>r[1]===mode.value), idx=Number(step.value)
+  const sum=(i,j)=>rows.reduce((s,r)=>s+r[i][j],0)
+  const changed=rows.filter(r=>r[2][0]!==r[idx][0]).length
+  root.querySelector("#prune-counts").textContent="Упрощено "+changed+" из 11  ·  Слагаемые "+sum(2,0)+" → "+sum(idx,0)+"  ·  Узлы "+sum(2,1)+" → "+sum(idx,1)
+  const pair=(a,b)=>a===b?String(a):'<span class="valuepair"><span>'+a+' →</span><strong>'+b+'</strong></span>'
+  root.querySelector("tbody").innerHTML=rows.map(r=>{
+    const a=r[2],b=r[idx],d=(b[2]/a[2]-1)*100
+    const label=d===0?'':(d>0?'+':'−')+(Math.abs(d)<.01?' <0.01':Math.abs(d).toFixed(2))+'%'
+    const delta=d===0?'':('<div class="v-change '+(d<0?'better':'worse')+'">'+label+'</div>')
+    return '<tr><td>'+r[0]+'</td><td class="text-end">'+pair(a[0],b[0])+'</td><td class="text-end">'+pair(a[1],b[1])+'</td><td class="text-end v-start">'+fmt(a[2])+'</td><td class="text-end">'+fmt(b[2])+delta+'</td></tr>'
+  }).join('')
+}
+for(const control of [mode,step])control.addEventListener("change",render)
+render()
+})()
+</script>
+</body></html>

@@ -12,6 +12,7 @@ GFN-SR · Символьная регрессия с помощью GFlowNets
 * `Ноутбук с результатами <code/gfn_sr_beta24.ipynb>`_ · `Галерея деревьев до и после отбора <figures/gfn_sr_trees.html>`_ (скачайте HTML и откройте в браузере)
 * `Отчёт <paper/main.pdf>`_ · `Презентация <slides/main.pdf>`_ · `Документация <doc/source/index.rst>`_
 * `Исходный код <src/symbolic_gfn/>`_ · `Данные и их источники <code/DATA.md>`_ · `Результаты запусков <code/runs/>`_
+* `История разработки и экспериментов <doc/session/README.md>`_ · `Выгрузка диалога в JSON <doc/session/session.json>`_
 
 Аннотация
 ---------
